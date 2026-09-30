@@ -31,7 +31,7 @@ A VPN alone calls for **review**, not a block. Signals are not proof of fraud.
 Bare-IP lookups cover Tor and cloud-server ranges; VPN/proxy attribution and
 device checks require an SDK-backed live visit.
 
-**Free tier:** 1,000 visitor checks per hour, no credit card.
+**Free plan:** 10,000 visitor checks a month, no credit card; paid plans from €29 a month.
 [See the current limits](https://maskbreak.com/pricing).
 
 ## Build with your stack
