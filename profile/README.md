@@ -1,20 +1,32 @@
-# Maskbreak for developers
+[![Maskbreak — fraud checks for signups, logins and checkouts](https://raw.githubusercontent.com/sentinelsup/.github/main/profile/maskbreak.svg)](https://maskbreak.com)
 
-Use a server SDK to check a visit before signup or checkout. Use the MCP server to look up an IP address from a developer tool.
+[**Try the Next.js sandbox**](https://github.com/sentinelsup/maskbreak-nextjs) · [Documentation](https://docs.maskbreak.com/) · [API reference](https://maskbreak.com/api) · [Service status](https://maskbreak.com/status)
 
-| Project | Install | Start with |
+Maskbreak checks a browser visit and returns a recommendation with reasons. Your app decides whether to continue, ask for verification or stop the action.
+
+## Try a signup
+
+Start with the [Next.js sandbox](https://github.com/sentinelsup/maskbreak-nextjs). Run three sample signups and inspect the response for **allow**, **review** and **block**. The examples use synthetic data and need no account or API key.
+
+Already have a signup form?
+
+- **[Supabase Auth](https://github.com/sentinelsup/maskbreak-supabase)** — Check a signup in a signed Before User Created hook.
+- **[Cloudflare Workers](https://github.com/sentinelsup/maskbreak-cloudflare-worker)** — Check form submissions at the edge before they reach your server.
+
+## Connect your backend
+
+| SDK | Install | Working example |
 | --- | --- | --- |
-| [Node.js SDK](https://github.com/sentinelsup/maskbreak-node) | `npm install @sentinelsup/sdk` | [Express signup guard](https://github.com/sentinelsup/maskbreak-node/blob/main/examples/signup-guard.js) |
-| [Python SDK](https://github.com/sentinelsup/maskbreak-python) | `pip install sentinelsup` | [Django middleware](https://github.com/sentinelsup/maskbreak-python/blob/main/examples/django_middleware.py) |
-| [PHP SDK](https://github.com/sentinelsup/maskbreak-php) | `composer require sentinelsup/sdk` | [WooCommerce checkout](https://github.com/sentinelsup/maskbreak-php/blob/main/examples/woocommerce-checkout.php) |
-| [MCP server](https://github.com/sentinelsup/maskbreak-mcp) | `npx @sentinelsup/mcp` | [Claude and Cursor setup](https://github.com/sentinelsup/maskbreak-mcp#setup) |
+| [Node.js and TypeScript](https://github.com/sentinelsup/maskbreak-node) | `npm install @sentinelsup/sdk` | [Repeat signups](https://github.com/sentinelsup/maskbreak-node/blob/main/examples/signup-guard.js) |
+| [Python](https://github.com/sentinelsup/maskbreak-python) | `pip install sentinelsup` | [Django middleware](https://github.com/sentinelsup/maskbreak-python/blob/main/examples/django_middleware.py) |
+| [PHP](https://github.com/sentinelsup/maskbreak-php) | `composer require sentinelsup/sdk` | [WooCommerce checkout](https://github.com/sentinelsup/maskbreak-php/blob/main/examples/woocommerce-checkout.php) |
 
-### Your first visitor check
+Keep your API key on the server. Start in **watch mode** to see how the recommendations apply to real traffic while signups continue. [Read the integration guide →](https://maskbreak.com/integrate.md)
 
-1. Add the browser script to the form you want to check.
-2. Pass the network token and browser event ID to your backend. Keep the API key on the server.
-3. Log the decision and its reasons in watch mode while you assess how it behaves on your traffic.
+## Look up an IP address
 
-[Integration guide](https://maskbreak.com/integrate.md) · [API reference](https://maskbreak.com/api) · [Plans and usage limits](https://maskbreak.com/pricing) · [Service status](https://maskbreak.com/status)
+Connect the [Maskbreak MCP server](https://github.com/sentinelsup/maskbreak-mcp#setup) to a developer tool to check an IP against public Tor and cloud-hosting lists. VPN, proxy and device checks need a live browser visit.
 
-[Support](https://maskbreak.com/contact) · [Report a vulnerability privately](https://maskbreak.com/responsible-disclosure) · [Kaspar Tomson](https://github.com/kaspartomson20-alt)
+---
+
+[Plans and usage](https://maskbreak.com/pricing) · [Support](https://maskbreak.com/contact) · [Report a vulnerability privately](https://maskbreak.com/responsible-disclosure) · [Maintainer](https://github.com/kaspartomson20-alt)
