@@ -18,14 +18,14 @@ Already have a signup form?
 | SDK | Install | Working example |
 | --- | --- | --- |
 | [Node.js and TypeScript](https://github.com/sentinelsup/maskbreak-node) | `npm install @sentinelsup/sdk` | [Repeat signups](https://github.com/sentinelsup/maskbreak-node/blob/main/examples/signup-guard.js) |
-| [Python](https://github.com/sentinelsup/maskbreak-python) | `pip install sentinelsup` | [Django middleware](https://github.com/sentinelsup/maskbreak-python/blob/main/examples/django_middleware.py) |
+| [Python](https://github.com/sentinelsup/maskbreak-python) | `pip install maskbreak` | [Django middleware](https://github.com/sentinelsup/maskbreak-python/blob/main/examples/django_middleware.py) |
 | [PHP](https://github.com/sentinelsup/maskbreak-php) | `composer require sentinelsup/sdk` | [WooCommerce checkout](https://github.com/sentinelsup/maskbreak-php/blob/main/examples/woocommerce-checkout.php) |
 
 Keep your API key on the server. Start in **watch mode** to see how the recommendations apply to real traffic while signups continue. [Read the integration guide →](https://maskbreak.com/integrate.md)
 
-## Look up an IP address
+## Check service status
 
-Connect the [Maskbreak MCP server](https://github.com/sentinelsup/maskbreak-mcp#setup) to a developer tool to check an IP against public Tor and cloud-hosting lists. VPN, proxy and device checks need a live browser visit.
+Connect the [Maskbreak MCP server](https://github.com/sentinelsup/maskbreak-mcp#setup) to your developer tool to check API health and uptime. No API key is required.
 
 ---
 
