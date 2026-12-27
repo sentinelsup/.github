@@ -21,7 +21,7 @@ paid bug-bounty programme; public credit and swag are offered instead.
 
 ## What this org covers
 
-The published packages — `@sentinelsup/sdk`, `sentinelsup` (PyPI),
+The published packages — `@sentinelsup/sdk`, `maskbreak` (PyPI),
 `sentinelsup/sdk` (Packagist) and `@sentinelsup/mcp` — are in scope, as is the
 API they call. Only the latest release of each SDK receives fixes.
 
