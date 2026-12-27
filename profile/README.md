@@ -29,4 +29,4 @@ Connect the [Maskbreak MCP server](https://github.com/maskbreak-labs/maskbreak-m
 
 ---
 
-[Plans and usage](https://maskbreak.com/pricing) · [Support](https://maskbreak.com/contact) · [Report a vulnerability privately](https://maskbreak.com/responsible-disclosure) · [Maintainer](https://github.com/kaspartomson20-alt)
+[Plans and usage](https://maskbreak.com/pricing) · [Support](https://maskbreak.com/contact) · [Report a vulnerability privately](https://maskbreak.com/responsible-disclosure) · [Maintainer](https://github.com/kaspartomson)
